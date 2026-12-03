@@ -1,0 +1,28 @@
+{"size": 11, "nots": [6], "ordered": false, "canon": true, "productive": false, "result": "UNSAT", "secs": 148.7, "vars": 1916, "tag": ""}
+{"size": 11, "nots": [3], "ordered": false, "canon": true, "productive": false, "result": "UNSAT", "secs": 177.8, "vars": 1922, "tag": ""}
+{"size": 11, "nots": [2], "ordered": false, "canon": true, "productive": false, "result": "UNSAT", "secs": 197.4, "vars": 1924, "tag": ""}
+{"size": 11, "nots": [8], "ordered": false, "canon": true, "productive": false, "result": "UNSAT", "secs": 259.2, "vars": 1912, "tag": ""}
+{"size": 11, "nots": [5], "ordered": false, "canon": true, "productive": false, "result": "TIMEOUT", "secs": 300.0, "vars": 1918, "tag": ""}
+{"size": 11, "nots": [1], "ordered": false, "canon": true, "productive": false, "result": "TIMEOUT", "secs": 300.1, "vars": 1926, "tag": ""}
+{"size": 11, "nots": [7], "ordered": false, "canon": true, "productive": false, "result": "TIMEOUT", "secs": 300.0, "vars": 1914, "tag": ""}
+{"size": 11, "nots": [4], "ordered": false, "canon": true, "productive": false, "result": "TIMEOUT", "secs": 300.1, "vars": 1920, "tag": ""}
+{"size": 11, "nots": [9], "ordered": false, "canon": true, "productive": false, "result": "TIMEOUT", "secs": 300.1, "vars": 1910, "tag": ""}
+{"size": 11, "nots": [10], "ordered": false, "canon": true, "productive": false, "result": "TIMEOUT", "secs": 300.3, "vars": 1908, "tag": ""}
+{"size": 11, "nots": [0], "ordered": false, "canon": true, "productive": false, "result": "TIMEOUT", "secs": 300.2, "vars": 1928, "tag": ""}
+{"size": 11, "nots": [1], "ordered": false, "canon": true, "productive": false, "lite": true, "result": "UNSAT", "secs": 130.5, "vars": 2646, "tag": "--lite"}
+{"size": 11, "nots": [4], "ordered": false, "canon": true, "productive": false, "lite": true, "result": "UNSAT", "secs": 138.6, "vars": 2640, "tag": "--lite"}
+{"size": 11, "nots": [3], "ordered": false, "canon": true, "productive": false, "lite": true, "result": "UNSAT", "secs": 150.3, "vars": 2642, "tag": "--lite"}
+{"size": 11, "nots": [2], "ordered": false, "canon": true, "productive": false, "lite": true, "result": "UNSAT", "secs": 152.0, "vars": 2644, "tag": "--lite"}
+{"size": 11, "nots": [6], "ordered": false, "canon": true, "productive": false, "lite": true, "result": "UNSAT", "secs": 182.7, "vars": 2636, "tag": "--lite"}
+{"size": 11, "nots": [5], "ordered": false, "canon": true, "productive": false, "lite": true, "result": "UNSAT", "secs": 198.2, "vars": 2638, "tag": "--lite"}
+{"size": 11, "nots": [8], "ordered": false, "canon": true, "productive": false, "lite": true, "support": false, "result": "UNSAT", "secs": 161.0, "vars": 2632, "tag": "--lite"}
+{"size": 11, "nots": [7], "ordered": false, "canon": true, "productive": false, "lite": true, "support": false, "result": "UNSAT", "secs": 177.8, "vars": 2634, "tag": "--lite"}
+{"size": 11, "nots": [9], "ordered": false, "canon": true, "productive": false, "lite": true, "support": false, "result": "UNSAT", "secs": 171.7, "vars": 2630, "tag": "--lite"}
+{"size": 11, "nots": [10], "ordered": false, "canon": true, "productive": false, "lite": true, "support": false, "result": "UNSAT", "secs": 195.7, "vars": 2628, "tag": "--lite"}
+{"size": 12, "nots": [1, 4], "ordered": false, "canon": true, "productive": false, "lite": true, "support": false, "result": "UNSAT", "secs": 86.7, "vars": 2780, "tag": "--lite"}
+{"size": 12, "nots": [1, 3], "ordered": false, "canon": true, "productive": false, "lite": true, "support": false, "result": "UNSAT", "secs": 97.1, "vars": 2782, "tag": "--lite"}
+{"size": 12, "nots": [1, 5], "ordered": false, "canon": true, "productive": false, "lite": true, "support": false, "result": "UNSAT", "secs": 115.7, "vars": 2778, "tag": "--lite"}
+{"size": 12, "nots": [1, 6], "ordered": false, "canon": true, "productive": false, "lite": true, "support": false, "result": "UNSAT", "secs": 129.6, "vars": 2776, "tag": "--lite"}
+{"size": 12, "nots": [1, 7], "ordered": false, "canon": true, "productive": false, "lite": true, "support": false, "result": "UNSAT", "secs": 165.9, "vars": 2774, "tag": "--lite"}
+{"size": 12, "nots": [1, 8], "ordered": false, "canon": true, "productive": false, "lite": true, "support": false, "result": "UNSAT", "secs": 161.9, "vars": 2772, "tag": "--lite"}
+{"size": 12, "nots": [1, 9], "ordered": false, "canon": true, "productive": false, "lite": true, "support": false, "result": "UNSAT", "secs": 173.6, "vars": 2770, "tag": "--lite"}

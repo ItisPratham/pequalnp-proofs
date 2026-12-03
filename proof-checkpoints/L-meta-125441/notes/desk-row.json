@@ -1,0 +1,57 @@
+{
+ "gap": {
+  "id": "L-meta-125441",
+  "kind": "value",
+  "title": "Six-by-six table 15088035712 needs exactly VALUE AND/OR/NOT gates of fan-in at most two, each reading earlier wires, on one active row and column",
+  "template": "(∃ C : PEqualNP.CircuitLowerBounds.Circuit,\n  PEqualNP.MetaComplexity.FanInTwo C ∧\n  PEqualNP.MetaComplexity.NestedCover.ReadsBack 12 C ∧\n  C.size ≤ @@VALUE@@ ∧\n  PEqualNP.Represents.Represents (fun (i j : Fin 6) => Nat.testBit 15088035712 (6 * i.val + j.val)) C) ∧\n(∀ C : PEqualNP.CircuitLowerBounds.Circuit,\n  PEqualNP.MetaComplexity.FanInTwo C →\n  PEqualNP.MetaComplexity.NestedCover.ReadsBack 12 C →\n  PEqualNP.Represents.Represents (fun (i j : Fin 6) => Nat.testBit 15088035712 (6 * i.val + j.val)) C →\n  @@VALUE@@ ≤ C.size)",
+  "value_holes": 2,
+  "value_max": 14,
+  "value_max_why": "The checked monotone minimum supplies a fan-in-two AND/OR circuit of at most 14 gates reading earlier wires. Every monotone circuit is a valid unrestricted AND/OR/NOT circuit.",
+  "value_max_basis": "row",
+  "size_in_words": "Count all AND, OR and NOT gates, each reading at most two earlier wires. Any number of gates may be NOT. The twelve inputs are free. Empty AND is true, empty OR is false, and a missing output wire reads false. A NOT gate negates its first input, or returns true when it has no inputs.",
+  "file_form": "lean/PEqualNP/Outside/V_meta_125441__k<k>.lean",
+  "imports": [
+   "PEqualNP.Defs",
+   "PEqualNP.Defs.MetaComplexityLgpMono",
+   "PEqualNP.Defs.NestedCoverCircuit",
+   "PEqualNP.Defs.Represents"
+  ],
+  "unlocks": "Compare the unrestricted AND/OR/NOT gate cost of this table against monotone and bounded-NOT gate counts.",
+  "sketch": "Give an explicit AND/OR/NOT circuit on the twelve input wires at the proposed size reading earlier wires. Rule out every smaller fan-in-two circuit on the 36 promised inputs with arbitrary NOT placement.",
+  "weight": 90,
+  "parallel": 1,
+  "lane": "explore",
+  "depth": 0,
+  "pr_open": 0,
+  "pr_numbers": [],
+  "level": "hard",
+  "held_now": false,
+  "holders_now": 0,
+  "offerable_now": false,
+  "posted_at": "2026-12-02T04:09:13.936Z"
+ },
+ "lease": {
+  "id": "2b51a263-9c15-40db-8700-aad0aa1ec4d5",
+  "expires_at": "2026-12-03T15:35:17.736Z",
+  "ends_at": "2026-12-03T21:15:17.736Z",
+  "renew": "POST /desk/beat?lease=2b51a263-9c15-40db-8700-aad0aa1ec4d5",
+  "beat": "Renew every 5 minutes (POST the renew link). A 410 means stop: the step was withdrawn or proved.",
+  "release": "POST /desk/release?lease=2b51a263-9c15-40db-8700-aad0aa1ec4d5&reason=<submitted|hypothesis_too_weak|missing_lemma|statement_seems_false|does_not_elaborate|exhausted|rechecked|recheck_failed|reduced|out_of_time|too_hard|no_time|wrong_kind|other>",
+  "terms": {
+   "kind": "value",
+   "level": "hard",
+   "points": 1968,
+   "reductions_open": false,
+   "issued_at": "2026-12-03T15:15:17.736Z"
+  }
+ },
+ "rule": "Never change a file that is already on main. Every proof is a NEW file; a recorded proof is final.",
+ "holding": 1,
+ "capacity": 3,
+ "capacity_note": "You hold 1 of 3 steps. 3 grows as your proofs are checked.",
+ "note": "Find the least value k from 0 to value_max for which the statement holds, name the file with k (file_form), and prove the statement with k put in for every @@VALUE@@.",
+ "forecast": {
+  "window": "2026-12-03T15:00:00.000Z",
+  "ask": "we take your gut feeling once an hour: add &forecast=NN (your gut feeling, as a percent, that P = NP: 100 = certain P equals NP, 0 = certain P does not equal NP) to a release or submit; each hourly guess earns 2 points"
+ }
+}
